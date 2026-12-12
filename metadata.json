@@ -1,0 +1,6 @@
+{
+  "name": "Horror Studio Pro",
+  "description": "Éditeur vidéo d'horreur cinématographique propulsé par l'IA avec moteur d'effets en temps réel, créatures animées, audio spatial et export multi-formats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
